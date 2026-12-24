@@ -1,0 +1,13 @@
+[project]
+name = "apc-hcl-chatbot"
+version = "0.1.0"
+description = "Chatbot HCL pour la prise en charge des frais de publication (APC)"
+requires-python = ">=3.12"
+dependencies = [
+    "mistralai-workflows[mistralai]>=4.0.0",
+    "mistralai-agents>=1.0.0",
+    "pydantic>=2.0.0",
+]
+
+[tool.uv.workspace]
+members = ["apps/worker", "apps/api"]
